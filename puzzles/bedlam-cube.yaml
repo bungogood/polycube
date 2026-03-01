@@ -1,0 +1,42 @@
+title: "Bedlam Cube"
+size: [4, 4, 4]
+pieces:
+  - name: "flat-R"
+    color: "blue"
+    coords: ["010", "110", "210", "100", "220"]
+  - name: "flat-X-plus"
+    color: "red"
+    coords: ["010", "110", "210", "100", "120"]
+  - name: "flat-W"
+    color: "yellow"
+    coords: ["000", "100", "110", "210", "220"]
+  - name: "bent-W-tip"
+    color: "red"
+    coords: ["000", "100", "110", "210", "211"]
+  - name: "folded-X"
+    color: "yellow"
+    coords: ["010", "110", "210", "100", "111"]
+  - name: "z-bump"
+    color: "red"
+    coords: ["110", "210", "000", "100", "101"]
+  - name: "bent-T"
+    color: "yellow"
+    coords: ["000", "100", "200", "110", "111"]
+  - name: "tall-L-bump"
+    color: "red"
+    coords: ["010", "110", "210", "000", "011"]
+  - name: "twisted-Z"
+    color: "yellow"
+    coords: ["010", "110", "210", "000", "211"]
+  - name: "L-bump-end"
+    color: "yellow"
+    coords: ["010", "110", "210", "200", "201"]
+  - name: "squiggle"
+    color: "blue"
+    coords: ["000", "100", "110", "111", "211"]
+  - name: "bent-R-tip"
+    color: "blue"
+    coords: ["010", "110", "210", "000", "111"]
+  - name: "squiggle"
+    color: "yellow"
+    coords: ["010", "110", "000", "001"]

@@ -1,0 +1,15 @@
+title: "Heinz IQ Cube"
+size: [5, 5, 5]
+pieces:
+  - name: "2x2x3"
+    color: "white"
+    coords: ["000", "100", "200", "010", "110", "210", "001", "101", "201", "011", "111", "211"]
+    count: 6
+  - name: "2x1x4"
+    color: "white"
+    coords: ["000", "100", "200", "300", "010", "110", "210", "310"]
+    count: 6
+  - name: "1x1x1"
+    color: "white"
+    coords: ["000"]
+    count: 5

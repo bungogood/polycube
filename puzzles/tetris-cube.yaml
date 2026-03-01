@@ -1,0 +1,39 @@
+title: "Tetris Cube"
+size: [4, 4, 4]
+pieces:
+  - name: "y"
+    color: "red"
+    coords: ["000", "100", "200", "300", "210"]
+  - name: "V"
+    color: "red"
+    coords: ["000", "100", "200", "210", "220"]
+  - name: "z"
+    color: "blue"
+    coords: ["000", "100", "200", "210", "310"]
+  - name: "squiggle"
+    color: "yellow"
+    coords: ["000", "100", "101", "111", "211"]
+  - name: "bent-T"
+    color: "yellow"
+    coords: ["000", "100", "200", "110", "111"]
+  - name: "L-bump"
+    color: "yellow"
+    coords: ["000", "100", "200", "210", "211"]
+  - name: "bent-X-plus"
+    color: "yellow"
+    coords: ["010", "110", "210", "100", "121", "111"]
+  - name: "squiggle"
+    color: "blue"
+    coords: ["000", "010", "110", "120", "121"]
+  - name: "P-bump"
+    color: "red"
+    coords: ["000", "010", "011", "110", "111"]
+  - name: "V-bump-end"
+    color: "blue"
+    coords: ["000", "100", "200", "210", "220", "221"]
+  - name: "F-bump"
+    color: "red"
+    coords: ["000", "001", "100", "110", "120", "210"]
+  - name: "V-bump-edge"
+    color: "blue"
+    coords: ["000", "100", "200", "210", "211", "220"]

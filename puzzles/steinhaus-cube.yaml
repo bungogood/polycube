@@ -1,0 +1,21 @@
+title: "Steinhaus Cube"
+size: [3, 3, 3]
+pieces:
+  - name: "Z-twisted"
+    color: "white"
+    coords: ["100", "200", "110", "111", "011"]
+  - name: "L-bump"
+    color: "white"
+    coords: ["000", "100", "010", "020", "101"]
+  - name: "T-bump"
+    color: "white"
+    coords: ["000", "010", "020", "110", "021"]
+  - name: "twist-right"
+    color: "white"
+    coords: ["000", "100", "010", "101"]
+  - name: "L"
+    color: "white"
+    coords: ["000", "100", "010", "020"]
+  - name: "twist-left"
+    color: "white"
+    coords: ["000", "100", "010", "011"]

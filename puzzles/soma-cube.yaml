@@ -1,0 +1,24 @@
+title: "Soma Cube"
+size: [3, 3, 3]
+pieces:
+  - name: "V"
+    color: "white"
+    coords: ["000", "100", "010"]
+  - name: "L"
+    color: "white"
+    coords: ["000", "100", "010", "020"]
+  - name: "T"
+    color: "white"
+    coords: ["000", "010", "020", "110"]
+  - name: "Z"
+    color: "white"
+    coords: ["000", "010", "110", "120"]
+  - name: "twist-right"
+    color: "white"
+    coords: ["000", "100", "010", "101"]
+  - name: "twist-left"
+    color: "white"
+    coords: ["000", "100", "010", "011"]
+  - name: "pinnacle"
+    color: "white"
+    coords: ["000", "100", "010", "001"]

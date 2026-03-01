@@ -1,0 +1,42 @@
+title: "Big Brother"
+size: [4, 4, 4]
+pieces:
+  - name: "flat-X-plus"
+    color: "blue"
+    coords: ["010", "110", "210", "100", "120"]
+  - name: "squiggle"
+    color: "blue"
+    coords: ["001", "101", "111", "110"]
+  - name: "twist-right"
+    color: "white"
+    coords: ["001", "101", "111", "211", "210"]
+  - name: "bent-Z"
+    color: "blue"
+    coords: ["101", "201", "111", "110", "010"]
+  - name: "bent-L-right"
+    color: "white"
+    coords: ["001", "101", "100", "011", "021"]
+  - name: "bent-club"
+    color: "blue"
+    coords: ["100", "110", "210", "111", "011"]
+  - name: "Z"
+    color: "blue"
+    coords: ["010", "110", "210", "200", "020"]
+  - name: "twist-left"
+    color: "white"
+    coords: ["011", "111", "101", "010", "020"]
+  - name: "bent-L-mirror"
+    color: "blue"
+    coords: ["001", "101", "000", "111", "121"]
+  - name: "bent-T"
+    color: "blue"
+    coords: ["001", "101", "201", "100", "110"]
+  - name: "flat-U"
+    color: "white"
+    coords: ["000", "100", "200", "010", "210"]
+  - name: "dislocated-plus"
+    color: "blue"
+    coords: ["011", "111", "211", "101", "210"]
+  - name: "twisted-S"
+    color: "blue"
+    coords: ["000", "100", "200", "201", "010"]
